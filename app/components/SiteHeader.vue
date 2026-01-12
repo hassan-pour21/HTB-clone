@@ -4,7 +4,7 @@ const theme = useThemeStore()
 </script>
 
 <template>
-  <header class="navbar bg-htb-bg border-b border-htb-border text-white">
+  <header class="navbar bg-htb-bg border-b border-htb-border text-white p-4">
     <div class="navbar-start">
       <NuxtLink to="/" class="text-xl font-bold text-htb-accent">
         Hack The Box
@@ -29,16 +29,6 @@ const theme = useThemeStore()
         <span class="swap-on">☀</span>
         <span class="swap-off">🌙</span>
       </label>
-
-      <div class="dropdown dropdown-end lg:hidden">
-        <label tabindex="0" class="btn btn-ghost btn-sm">☰</label>
-        <ul tabindex="0" class="menu dropdown-content bg-htb-surface mt-3 p-2 shadow rounded w-52">
-          <li><NuxtLink to="/products">Products</NuxtLink></li>
-          <li><NuxtLink to="/solutions">Solutions</NuxtLink></li>
-          <li><NuxtLink to="/academy">Academy</NuxtLink></li>
-          <li><NuxtLink to="/pricing">Pricing</NuxtLink></li>
-        </ul>
-      </div>
     </div>
   </header>
 </template>
