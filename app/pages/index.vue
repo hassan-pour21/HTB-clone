@@ -9,8 +9,7 @@ import HeroSection from '~/components/landing/HeroSection.vue'
 import StatsSection from '~/components/landing/StatsSection.vue'
 import FeatureGrid from '~/components/landing/FeatureGrid.vue'
 import CTASection from '~/components/landing/CTASection.vue'
-import LabsShowcase from '~/components/landing/LabsShowcase.vue'
-import Testimonials from '~/components/landing/Testimonials.vue'
+
 </script>
 <template>
   <Container>
@@ -19,8 +18,7 @@ import Testimonials from '~/components/landing/Testimonials.vue'
   <StatsSection />
   <FeatureGrid />
   <CTASection />
-  </Container>
-  <LabsShowcase />
-  <Testimonials />
   
+  </Container>
+
 </template>
