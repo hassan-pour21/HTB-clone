@@ -20,6 +20,7 @@ onMounted(() => {
 </script>
 
 <template>
+  <BackgroundGrid />
   <NuxtLayout>
     <NuxtPage />
   </NuxtLayout>

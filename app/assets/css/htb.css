@@ -1,0 +1,31 @@
+:root {
+  --htb-bg: #0b0f14;
+  --htb-surface: #111822;
+  --htb-green: #9fef00;
+  --htb-text: #c9d1d9;
+}
+
+body {
+  background: var(--htb-bg);
+  color: var(--htb-text);
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.htb-green {
+  color: var(--htb-green);
+}
+
+.htb-card {
+  background: var(--htb-surface);
+  border: 1px solid rgba(159, 239, 0, 0.1);
+  border-radius: 12px;
+}
+
+
+.htb-glow {
+  transition: 0.2s;
+}
+.htb-glow:hover {
+  box-shadow: 0 0 30px rgba(159,239,0,0.25);
+  transform: translateY(-4px);
+}

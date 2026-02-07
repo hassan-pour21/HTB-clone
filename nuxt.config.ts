@@ -4,7 +4,7 @@ export default defineNuxtConfig({
     '@pinia/nuxt',
   ],
   ssr:true,
-  css: ['~/assets/css/main.css'],
+  css: ["~/assets/css/htb.css"],
 
   devtools: { enabled: true },
   app: {
@@ -19,4 +19,5 @@ export default defineNuxtConfig({
   runtimeConfig: {
     jwtSecret: process.env.JWT_SECRET,
   },
+  components : true
 })

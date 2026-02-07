@@ -2,7 +2,7 @@
   <div>
     <SiteHeader />
     <main>
-      <slot />
+      <NuxtPage />
     </main>
     <SiteFooter />
   </div>
